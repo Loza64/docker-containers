@@ -1,0 +1,10 @@
+server {
+    listen 80;
+    server_name mi-app.localhost;
+
+    location / {
+        set $upstream http://nombre-del-contenedor:puerto;
+        proxy_pass $upstream;
+        include /etc/nginx/snippets/proxy.conf;
+    }
+}
