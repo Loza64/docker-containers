@@ -5,6 +5,7 @@ Proxy inverso compartido para todos los backends y frontends en Docker. Cada app
 | URL | Contenedor |
 | --- | --- |
 | `http://api-rbac.localhost` | `net-api-rbac:3500` |
+| `http://react-dashboard.localhost` | `react-dashboard-app:8080` |
 
 ## Iniciar
 
