@@ -6,6 +6,9 @@ Proxy inverso compartido para todos los backends y frontends en Docker. Cada app
 | --- | --- |
 | `http://api-rbac.localhost` | `net-api-rbac:3500` |
 | `http://react-dashboard.localhost` | `react-dashboard-app:8080` |
+| `http://react-dashboard.localhost/api/` | `net-api-rbac:3500` (la API por el mismo origen del dashboard) |
+
+El dashboard consume la API por su propio origen para que la cookie de sesión (`SameSite=Strict`) funcione. `http://api-rbac.localhost` sigue disponible para Scalar, Postman u otros clientes.
 
 ## Iniciar
 
